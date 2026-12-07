@@ -5,23 +5,23 @@ class Ig < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.2/ig-0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "0fb2ab305b868182b442d5a18b10adb7a66052c2b34056b892e68896c03c604f"
+      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.3/ig-0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "2503fa54aae9d938a930feaa0273f62d8f858ab4d9abfe601786b12dd67bed99"
     end
     on_intel do
-      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.2/ig-0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "fe5c38f35dc5accb32b574113b22aae4a4186799ee8382b8571ef15dd5867197"
+      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.3/ig-0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "4e59362213820c69532ba374fefd2466680f33d14a60688fa729046310f8b315"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.2/ig-0.1.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "406ca6007d7086b97566b6775e9d6b60b99754a9dca2ebc1f5816923a527d9cc"
+      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.3/ig-0.1.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "783b69b5fda4aceef70453c093dff7eb64fab7d6fca1bdb42e721bbbc88e05fc"
     end
     on_intel do
-      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.2/ig-0.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "09333e4630f2715e0f94b8cf06b08c8307ce676f515cb640b4f7c900af517e53"
+      url "https://github.com/mrzdevcore/intent-graph/releases/download/v0.1.3/ig-0.1.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4673a42bedea9156d415ac00759cee15423a27f52a9932fa551b37e20f8dcc08"
     end
   end
 
